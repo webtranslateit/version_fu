@@ -84,7 +84,7 @@ jobs:
 
       # Exchanges this run's OIDC token for a short-lived rubygems.org push key.
       - if: steps.published.outputs.value == 'false'
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Push to rubygems.org
         if: steps.published.outputs.value == 'false'
